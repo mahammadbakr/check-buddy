@@ -6,8 +6,25 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		9001E96430B885DB0077F62D /* RxSwift in Frameworks */ = {isa = PBXBuildFile; productRef = 9001E96130B885DB0077F62D /* RxSwift */; };
+		9001E96530B885DB0077F62D /* RxCocoa in Frameworks */ = {isa = PBXBuildFile; productRef = 9001E96230B885DB0077F62D /* RxCocoa */; };
+		9001E96630B885DB0077F62D /* RxRelay in Frameworks */ = {isa = PBXBuildFile; productRef = 9001E96330B885DB0077F62D /* RxRelay */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		9001E95630B885DB0077F62D /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 9001E92F30B885D90077F62D /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 9001E93630B885D90077F62D;
+			remoteInfo = "check-buddy";
+		};
+/* End PBXContainerItemProxy section */
+
 /* Begin PBXFileReference section */
 		9001E93730B885DA0077F62D /* check-buddy.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "check-buddy.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		9001E95030B885DB0077F62D /* check-buddyTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "check-buddyTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -16,10 +33,25 @@
 			path = "check-buddy";
 			sourceTree = "<group>";
 		};
+		9001E95130B885DB0077F62D /* check-buddyTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "check-buddyTests";
+			sourceTree = "<group>";
+		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		9001E93430B885D90077F62D /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9001E96430B885DB0077F62D /* RxSwift in Frameworks */,
+				9001E96530B885DB0077F62D /* RxCocoa in Frameworks */,
+				9001E96630B885DB0077F62D /* RxRelay in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9001E95430B885DB0077F62D /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -33,6 +65,7 @@
 			isa = PBXGroup;
 			children = (
 				9001E93930B885DA0077F62D /* check-buddy */,
+				9001E95130B885DB0077F62D /* check-buddyTests */,
 				9001E93830B885DA0077F62D /* Products */,
 			);
 			sourceTree = "<group>";
@@ -41,6 +74,7 @@
 			isa = PBXGroup;
 			children = (
 				9001E93730B885DA0077F62D /* check-buddy.app */,
+				9001E95030B885DB0077F62D /* check-buddyTests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -65,10 +99,36 @@
 			);
 			name = "check-buddy";
 			packageProductDependencies = (
+				9001E96130B885DB0077F62D /* RxSwift */,
+				9001E96230B885DB0077F62D /* RxCocoa */,
+				9001E96330B885DB0077F62D /* RxRelay */,
 			);
 			productName = "check-buddy";
 			productReference = 9001E93730B885DA0077F62D /* check-buddy.app */;
 			productType = "com.apple.product-type.application";
+		};
+		9001E95230B885DB0077F62D /* check-buddyTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9001E95830B885DB0077F62D /* Build configuration list for PBXNativeTarget "check-buddyTests" */;
+			buildPhases = (
+				9001E95330B885DB0077F62D /* Sources */,
+				9001E95430B885DB0077F62D /* Frameworks */,
+				9001E95530B885DB0077F62D /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				9001E95730B885DB0077F62D /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				9001E95130B885DB0077F62D /* check-buddyTests */,
+			);
+			name = "check-buddyTests";
+			packageProductDependencies = (
+			);
+			productName = "check-buddyTests";
+			productReference = 9001E95030B885DB0077F62D /* check-buddyTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
 		};
 /* End PBXNativeTarget section */
 
@@ -83,6 +143,10 @@
 					9001E93630B885D90077F62D = {
 						CreatedOnToolsVersion = 26.1.1;
 					};
+					9001E95230B885DB0077F62D = {
+						CreatedOnToolsVersion = 26.1.1;
+						TestTargetID = 9001E93630B885D90077F62D;
+					};
 				};
 			};
 			buildConfigurationList = 9001E93230B885D90077F62D /* Build configuration list for PBXProject "check-buddy" */;
@@ -94,18 +158,29 @@
 			);
 			mainGroup = 9001E92E30B885D90077F62D;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				9001E96030B885DB0077F62D /* XCRemoteSwiftPackageReference "RxSwift" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 9001E93830B885DA0077F62D /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
 				9001E93630B885D90077F62D /* check-buddy */,
+				9001E95230B885DB0077F62D /* check-buddyTests */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
 		9001E93530B885D90077F62D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9001E95530B885DB0077F62D /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -122,7 +197,22 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		9001E95330B885DB0077F62D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		9001E95730B885DB0077F62D /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 9001E93630B885D90077F62D /* check-buddy */;
+			targetProxy = 9001E95630B885DB0077F62D /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		9001E94030B885DB0077F62D /* Debug */ = {
@@ -263,7 +353,7 @@
 				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
 				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
 				IPHONEOS_DEPLOYMENT_TARGET = 26.1;
 				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
 				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
@@ -272,15 +362,16 @@
 				PRODUCT_BUNDLE_IDENTIFIER = "solway.check-buddy";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				REGISTER_APP_GROUPS = YES;
-				SDKROOT = auto;
+				SDKROOT = iphoneos;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TARGETED_DEVICE_FAMILY = 1;
 				XROS_DEPLOYMENT_TARGET = 26.1;
 			};
 			name = Debug;
@@ -307,7 +398,7 @@
 				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphoneos*]" = UIStatusBarStyleDefault;
 				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
 				IPHONEOS_DEPLOYMENT_TARGET = 26.1;
 				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
 				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
@@ -316,16 +407,65 @@
 				PRODUCT_BUNDLE_IDENTIFIER = "solway.check-buddy";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				REGISTER_APP_GROUPS = YES;
-				SDKROOT = auto;
+				SDKROOT = iphoneos;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TARGETED_DEVICE_FAMILY = 1;
 				XROS_DEPLOYMENT_TARGET = 26.1;
+			};
+			name = Release;
+		};
+		9001E95930B885DB0077F62D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = R8GM76DSY2;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.1;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "solway.check-buddyTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/check-buddy.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/check-buddy";
+			};
+			name = Debug;
+		};
+		9001E95A30B885DB0077F62D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = R8GM76DSY2;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.1;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "solway.check-buddyTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/check-buddy.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/check-buddy";
 			};
 			name = Release;
 		};
@@ -350,7 +490,45 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
+		9001E95830B885DB0077F62D /* Build configuration list for PBXNativeTarget "check-buddyTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9001E95930B885DB0077F62D /* Debug */,
+				9001E95A30B885DB0077F62D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		9001E96030B885DB0077F62D /* XCRemoteSwiftPackageReference "RxSwift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/ReactiveX/RxSwift.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 6.10.2;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		9001E96130B885DB0077F62D /* RxSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 9001E96030B885DB0077F62D /* XCRemoteSwiftPackageReference "RxSwift" */;
+			productName = RxSwift;
+		};
+		9001E96230B885DB0077F62D /* RxCocoa */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 9001E96030B885DB0077F62D /* XCRemoteSwiftPackageReference "RxSwift" */;
+			productName = RxCocoa;
+		};
+		9001E96330B885DB0077F62D /* RxRelay */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 9001E96030B885DB0077F62D /* XCRemoteSwiftPackageReference "RxSwift" */;
+			productName = RxRelay;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 9001E92F30B885D90077F62D /* Project object */;
 }
