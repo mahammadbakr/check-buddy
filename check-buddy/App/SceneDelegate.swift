@@ -13,7 +13,12 @@ final class SceneDelegate: UIResponder, UIWindowSceneDelegate {
             ? AlwaysShowOnboarding()
             : ShowOnboardingOnce(service: onboardingService)
 
-        coordinator = AppCoordinator(window: window, launchStrategy: launchStrategy, onboardingService: onboardingService)
+        coordinator = AppCoordinator(
+            window: window,
+            launchStrategy: launchStrategy,
+            onboardingService: onboardingService,
+            vehicleService: VehicleService()
+        )
         coordinator?.start()
         self.window = window
     }
