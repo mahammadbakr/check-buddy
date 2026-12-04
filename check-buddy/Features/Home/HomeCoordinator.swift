@@ -4,12 +4,15 @@ import UIKit
 final class HomeCoordinator: Coordinator {
     private let window: UIWindow
     private let vehicleService: VehicleServicing
+    private let appearanceService: AppearanceServicing
+    private var settingsCoordinator: Coordinator?
     private let navigationController = UINavigationController()
     private let disposeBag = DisposeBag()
 
-    init(window: UIWindow, vehicleService: VehicleServicing) {
+    init(window: UIWindow, vehicleService: VehicleServicing, appearanceService: AppearanceServicing) {
         self.window = window
         self.vehicleService = vehicleService
+        self.appearanceService = appearanceService
     }
 
     func start() {
@@ -19,6 +22,10 @@ final class HomeCoordinator: Coordinator {
             .subscribe(onNext: { [weak self] in self?.showDetails(for: $0) })
             .disposed(by: disposeBag)
 
+        viewModel.didRequestSettings
+            .subscribe(onNext: { [weak self] in self?.showSettings() })
+            .disposed(by: disposeBag)
+
         navigationController.navigationBar.prefersLargeTitles = true
         navigationController.viewControllers = [HomeViewController(viewModel: viewModel)]
         window.setRoot(navigationController)
@@ -26,6 +33,17 @@ final class HomeCoordinator: Coordinator {
 
     private func showDetails(for vin: VIN) {
         let viewModel = VehicleDetailsViewModel(vin: vin, service: vehicleService)
+
+        viewModel.didRequestReport
+            .subscribe(onNext: { UIApplication.shared.open($0) })
+            .disposed(by: disposeBag)
+
         navigationController.pushViewController(VehicleDetailsViewController(viewModel: viewModel), animated: true)
+    }
+
+    private func showSettings() {
+        let coordinator = SettingsCoordinator(navigationController: navigationController, appearanceService: appearanceService)
+        settingsCoordinator = coordinator
+        coordinator.start()
     }
 }

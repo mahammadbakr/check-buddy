@@ -7,6 +7,7 @@ final class HomeViewController: UIViewController {
     private let vinField = UITextField()
     private let counterLabel = UILabel()
     private let checkButton = UIButton(configuration: .filled())
+    private let settingsButton = UIBarButtonItem(image: UIImage(systemName: "gearshape"))
     private let disposeBag = DisposeBag()
 
     init(viewModel: HomeViewModel) {
@@ -33,7 +34,8 @@ final class HomeViewController: UIViewController {
 
         let output = viewModel.transform(.init(
             vinText: vinField.rx.text.orEmpty.asObservable(),
-            checkTap: checkTap
+            checkTap: checkTap,
+            settingsTap: settingsButton.rx.tap.asObservable()
         ))
 
         output.vinText
@@ -51,6 +53,8 @@ final class HomeViewController: UIViewController {
 
     private func setupViews() {
         title = "CheckBuddy"
+        navigationItem.rightBarButtonItem = settingsButton
+        settingsButton.accessibilityLabel = "Settings"
         view.backgroundColor = .systemBackground
 
         vinField.placeholder = "e.g. 1HGCM82633A004352"

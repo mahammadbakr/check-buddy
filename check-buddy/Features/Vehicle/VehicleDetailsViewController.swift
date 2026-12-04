@@ -9,6 +9,8 @@ final class VehicleDetailsViewController: UIViewController {
     private let errorLabel = UILabel()
     private let retryButton = UIButton(configuration: .tinted())
     private let errorStack = UIStackView()
+    private let reportsView = UIStackView()
+    private var reportButtons: [UIButton] = []
     private let disposeBag = DisposeBag()
 
     init(viewModel: VehicleDetailsViewModel) {
@@ -27,9 +29,24 @@ final class VehicleDetailsViewController: UIViewController {
         bind()
     }
 
+    override func viewDidLayoutSubviews() {
+        super.viewDidLayoutSubviews()
+        let size = reportsView.systemLayoutSizeFitting(
+            CGSize(width: tableView.bounds.width, height: 0),
+            withHorizontalFittingPriority: .required,
+            verticalFittingPriority: .fittingSizeLevel
+        )
+        guard reportsView.frame.size != size else { return }
+        reportsView.frame.size = size
+        tableView.tableFooterView = reportsView
+    }
+
     private func bind() {
         let load = Observable.merge(.just(()), retryButton.rx.tap.asObservable())
-        let output = viewModel.transform(.init(load: load))
+        let reportSelected = Observable.merge(
+            zip(reportButtons, viewModel.reportLinks).map { button, link in button.rx.tap.map { link } }
+        )
+        let output = viewModel.transform(.init(load: load, reportSelected: reportSelected))
 
         output.title
             .drive(rx.title)
@@ -43,6 +60,11 @@ final class VehicleDetailsViewController: UIViewController {
                 cell.contentConfiguration = content
                 cell.selectionStyle = .none
             }
+            .disposed(by: disposeBag)
+
+        output.details
+            .map(\.isEmpty)
+            .drive(reportsView.rx.isHidden)
             .disposed(by: disposeBag)
 
         output.isLoading
@@ -78,6 +100,31 @@ final class VehicleDetailsViewController: UIViewController {
         errorStack.alignment = .center
         errorStack.addArrangedSubview(errorLabel)
         errorStack.addArrangedSubview(retryButton)
+
+        setupReports()
+    }
+
+    private func setupReports() {
+        let titleLabel = UILabel()
+        titleLabel.text = "Full History Reports"
+        titleLabel.font = .preferredFont(forTextStyle: .headline)
+
+        reportButtons = viewModel.reportLinks.map { link in
+            var configuration = UIButton.Configuration.gray()
+            configuration.title = link.title
+            configuration.image = UIImage(systemName: "arrow.up.right.square")
+            configuration.imagePlacement = .trailing
+            configuration.imagePadding = 8
+            configuration.cornerStyle = .large
+            return UIButton(configuration: configuration)
+        }
+
+        reportsView.axis = .vertical
+        reportsView.spacing = 10
+        reportsView.isLayoutMarginsRelativeArrangement = true
+        reportsView.directionalLayoutMargins = NSDirectionalEdgeInsets(top: 8, leading: 20, bottom: 32, trailing: 20)
+        reportsView.addArrangedSubview(titleLabel)
+        reportButtons.forEach(reportsView.addArrangedSubview)
     }
 
     private func layout() {

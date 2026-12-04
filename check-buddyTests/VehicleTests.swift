@@ -1,3 +1,4 @@
+import Foundation
 import RxCocoa
 import RxSwift
 import Testing
@@ -57,7 +58,7 @@ final class HomeViewModelTests {
     var requestedVIN: VIN?
 
     init() {
-        let output = viewModel.transform(.init(vinText: vinText, checkTap: checkTap))
+        let output = viewModel.transform(.init(vinText: vinText, checkTap: checkTap, settingsTap: .never()))
         output.vinText.drive(onNext: { self.text = $0 }).disposed(by: disposeBag)
         output.counter.drive(onNext: { self.counter = $0 }).disposed(by: disposeBag)
         output.isCheckEnabled.drive(onNext: { self.isCheckEnabled = $0 }).disposed(by: disposeBag)
@@ -97,7 +98,7 @@ final class VehicleDetailsViewModelTests {
 
     func load() {
         let viewModel = VehicleDetailsViewModel(vin: VIN("1HGCM82633A004352")!, service: service)
-        let output = viewModel.transform(.init(load: .just(())))
+        let output = viewModel.transform(.init(load: .just(()), reportSelected: .never()))
         output.title.drive(onNext: { self.title = $0 }).disposed(by: disposeBag)
         output.details.drive(onNext: { self.details = $0 }).disposed(by: disposeBag)
         output.isLoading.drive(onNext: { self.isLoading = $0 }).disposed(by: disposeBag)
@@ -125,5 +126,30 @@ final class VehicleDetailsViewModelTests {
         #expect(details.isEmpty)
         #expect(!isLoading)
         #expect(errorMessage == VehicleError.notFound.errorDescription)
+    }
+}
+
+struct ReportLinkTests {
+    let vin = VIN("1HGCM82633A004352")!
+
+    @Test func includesCarfaxAndCopartWithVIN() {
+        let links = ReportLink.all(for: vin)
+
+        #expect(links.contains { $0.title.contains("Carfax") && $0.url.host == "www.carfax.com" })
+        #expect(links.contains { $0.url.host == "www.copart.com" && $0.url.absoluteString.contains(vin.value) })
+        #expect(links.allSatisfy { $0.url.scheme == "https" })
+    }
+
+    @Test func tappingReportOpensItsURL() {
+        let viewModel = VehicleDetailsViewModel(vin: vin, service: VehicleServiceMock())
+        let reportSelected = PublishSubject<ReportLink>()
+        var openedURL: URL?
+        let disposable = viewModel.didRequestReport.subscribe(onNext: { openedURL = $0 })
+
+        _ = viewModel.transform(.init(load: .never(), reportSelected: reportSelected))
+        reportSelected.onNext(viewModel.reportLinks[2])
+
+        #expect(openedURL == viewModel.reportLinks[2].url)
+        disposable.dispose()
     }
 }

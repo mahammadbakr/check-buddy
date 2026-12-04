@@ -5,6 +5,7 @@ import RxSwift
 final class VehicleDetailsViewModel: ViewModelType {
     struct Input {
         let load: Observable<Void>
+        let reportSelected: Observable<ReportLink>
     }
 
     struct Output {
@@ -14,15 +15,26 @@ final class VehicleDetailsViewModel: ViewModelType {
         let errorMessage: Driver<String?>
     }
 
+    let reportLinks: [ReportLink]
+    var didRequestReport: Observable<URL> { reportRelay.asObservable() }
+
     private let vin: VIN
     private let service: VehicleServicing
+    private let reportRelay = PublishRelay<URL>()
+    private let disposeBag = DisposeBag()
 
     init(vin: VIN, service: VehicleServicing) {
         self.vin = vin
         self.service = service
+        reportLinks = ReportLink.all(for: vin)
     }
 
     func transform(_ input: Input) -> Output {
+        input.reportSelected
+            .map(\.url)
+            .bind(to: reportRelay)
+            .disposed(by: disposeBag)
+
         let result = input.load
             .flatMapLatest { [service, vin] in
                 service.vehicle(for: vin)

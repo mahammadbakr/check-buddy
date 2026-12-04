@@ -5,6 +5,7 @@ final class HomeViewModel: ViewModelType {
     struct Input {
         let vinText: Observable<String>
         let checkTap: Observable<Void>
+        let settingsTap: Observable<Void>
     }
 
     struct Output {
@@ -14,8 +15,10 @@ final class HomeViewModel: ViewModelType {
     }
 
     var didRequestCheck: Observable<VIN> { checkRelay.asObservable() }
+    var didRequestSettings: Observable<Void> { settingsRelay.asObservable() }
 
     private let checkRelay = PublishRelay<VIN>()
+    private let settingsRelay = PublishRelay<Void>()
     private let disposeBag = DisposeBag()
 
     func transform(_ input: Input) -> Output {
@@ -31,6 +34,10 @@ final class HomeViewModel: ViewModelType {
             .withLatestFrom(vin)
             .compactMap { $0 }
             .bind(to: checkRelay)
+            .disposed(by: disposeBag)
+
+        input.settingsTap
+            .bind(to: settingsRelay)
             .disposed(by: disposeBag)
 
         return Output(
