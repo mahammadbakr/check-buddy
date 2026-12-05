@@ -6,11 +6,17 @@ final class SettingsCoordinator: Coordinator {
 
     private let navigationController: UINavigationController
     private let appearanceService: AppearanceServicing
+    private let languageService: LanguageServicing
     private let disposeBag = DisposeBag()
 
-    init(navigationController: UINavigationController, appearanceService: AppearanceServicing) {
+    init(
+        navigationController: UINavigationController,
+        appearanceService: AppearanceServicing,
+        languageService: LanguageServicing
+    ) {
         self.navigationController = navigationController
         self.appearanceService = appearanceService
+        self.languageService = languageService
     }
 
     func start() {
@@ -19,6 +25,7 @@ final class SettingsCoordinator: Coordinator {
         viewModel.route
             .subscribe(onNext: { [weak self] route in
                 switch route {
+                case .language: self?.showLanguage()
                 case .terms: self?.showTerms()
                 case .support: self?.showSupport()
                 }
@@ -26,6 +33,11 @@ final class SettingsCoordinator: Coordinator {
             .disposed(by: disposeBag)
 
         navigationController.pushViewController(SettingsViewController(viewModel: viewModel), animated: true)
+    }
+
+    private func showLanguage() {
+        let viewModel = LanguageViewModel(service: languageService)
+        navigationController.pushViewController(LanguageViewController(viewModel: viewModel), animated: true)
     }
 
     private func showTerms() {
@@ -38,14 +50,14 @@ final class SettingsCoordinator: Coordinator {
         UIApplication.shared.open(url) { [weak self] opened in
             guard !opened else { return }
             let alert = UIAlertController(
-                title: "Contact Support",
-                message: "Email us at \(Self.supportEmail)",
+                title: L10n.Settings.supportAlertTitle,
+                message: L10n.Settings.supportAlertMessage(Self.supportEmail),
                 preferredStyle: .alert
             )
-            alert.addAction(UIAlertAction(title: "Copy Email", style: .default) { _ in
+            alert.addAction(UIAlertAction(title: L10n.Settings.copyEmail, style: .default) { _ in
                 UIPasteboard.general.string = Self.supportEmail
             })
-            alert.addAction(UIAlertAction(title: "OK", style: .cancel))
+            alert.addAction(UIAlertAction(title: L10n.Common.ok, style: .cancel))
             self?.navigationController.present(alert, animated: true)
         }
     }

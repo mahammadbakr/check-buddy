@@ -46,6 +46,11 @@ final class SettingsViewModelTests {
         #expect(route == nil)
     }
 
+    @Test func selectingLanguageOpensLanguageSettings() {
+        rowSelected.onNext(.language)
+        #expect(route == .language)
+    }
+
     @Test func selectingTermsAndSupportRoutes() {
         rowSelected.onNext(.terms)
         #expect(route == .terms)

@@ -12,8 +12,8 @@ enum VehicleError: LocalizedError {
 
     var errorDescription: String? {
         switch self {
-        case .notFound: "We couldn't find a car for this VIN. Please double-check it."
-        case .network: "Something went wrong. Check your connection and try again."
+        case .notFound: L10n.Vehicle.errorNotFound
+        case .network: L10n.Vehicle.errorNetwork
         }
     }
 }

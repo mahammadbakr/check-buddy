@@ -9,6 +9,11 @@ final class OnboardingViewController: UIViewController {
     private let nextButton = UIButton(configuration: .filled())
     private let skipButton = UIButton(configuration: .plain())
     private let disposeBag = DisposeBag()
+    private var didPlaceFirstPage = false
+
+    private var isRightToLeft: Bool {
+        view.effectiveUserInterfaceLayoutDirection == .rightToLeft
+    }
 
     init(viewModel: OnboardingViewModel) {
         self.viewModel = viewModel
@@ -26,9 +31,26 @@ final class OnboardingViewController: UIViewController {
         bind()
     }
 
+    override func viewDidLayoutSubviews() {
+        super.viewDidLayoutSubviews()
+        guard !didPlaceFirstPage, scrollView.bounds.width > 0 else { return }
+        didPlaceFirstPage = true
+        scrollView.contentOffset = offset(for: pageControl.currentPage)
+    }
+
+    private func offset(for page: Int) -> CGPoint {
+        let position = isRightToLeft ? viewModel.pages.count - 1 - page : page
+        return CGPoint(x: CGFloat(position) * scrollView.bounds.width, y: 0)
+    }
+
+    private var visiblePage: Int {
+        let position = Int((scrollView.contentOffset.x / scrollView.bounds.width).rounded())
+        return isRightToLeft ? viewModel.pages.count - 1 - position : position
+    }
+
     private func bind() {
         let pageChanged = scrollView.rx.didEndDecelerating
-            .map { [scrollView] in Int(scrollView.contentOffset.x / scrollView.bounds.width) }
+            .compactMap { [weak self] in self?.visiblePage }
 
         let output = viewModel.transform(.init(
             pageChanged: pageChanged,
@@ -54,7 +76,7 @@ final class OnboardingViewController: UIViewController {
         pageControl.currentPage = index
         pageControl.currentPageIndicatorTintColor = color
         nextButton.configuration?.baseBackgroundColor = color
-        scrollView.setContentOffset(CGPoint(x: CGFloat(index) * scrollView.bounds.width, y: 0), animated: true)
+        scrollView.setContentOffset(offset(for: index), animated: true)
     }
 
     private func setupViews() {
@@ -69,7 +91,7 @@ final class OnboardingViewController: UIViewController {
 
         nextButton.configuration?.cornerStyle = .capsule
 
-        skipButton.configuration?.title = "Skip"
+        skipButton.configuration?.title = L10n.Onboarding.skip
         skipButton.configuration?.baseForegroundColor = .secondaryLabel
     }
 

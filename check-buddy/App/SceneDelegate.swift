@@ -18,7 +18,8 @@ final class SceneDelegate: UIResponder, UIWindowSceneDelegate {
             launchStrategy: launchStrategy,
             onboardingService: onboardingService,
             vehicleService: VehicleService(),
-            appearanceService: AppearanceService()
+            appearanceService: AppearanceService(),
+            languageService: LanguageService()
         )
         coordinator?.start()
         self.window = window

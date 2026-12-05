@@ -10,17 +10,17 @@ enum Appearance: Int, CaseIterable {
 
     var title: String {
         switch self {
-        case .system: "System"
-        case .light: "Light"
-        case .dark: "Dark"
+        case .system: L10n.Settings.appearanceSystem
+        case .light: L10n.Settings.appearanceLight
+        case .dark: L10n.Settings.appearanceDark
         }
     }
 
-    var iconName: String {
+    var icon: Icon {
         switch self {
-        case .system: "circle.lefthalf.filled"
-        case .light: "sun.max"
-        case .dark: "moon"
+        case .system: .appearanceSystem
+        case .light: .appearanceLight
+        case .dark: .appearanceDark
         }
     }
 

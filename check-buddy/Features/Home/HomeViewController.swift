@@ -7,7 +7,7 @@ final class HomeViewController: UIViewController {
     private let vinField = UITextField()
     private let counterLabel = UILabel()
     private let checkButton = UIButton(configuration: .filled())
-    private let settingsButton = UIBarButtonItem(image: UIImage(systemName: "gearshape"))
+    private let settingsButton = UIBarButtonItem(image: Icon.settings.image)
     private let disposeBag = DisposeBag()
 
     init(viewModel: HomeViewModel) {
@@ -24,6 +24,11 @@ final class HomeViewController: UIViewController {
         setupViews()
         layout()
         bind()
+    }
+
+    override func viewDidLayoutSubviews() {
+        super.viewDidLayoutSubviews()
+        vinField.textAlignment = vinField.effectiveUserInterfaceLayoutDirection == .rightToLeft ? .right : .left
     }
 
     private func bind() {
@@ -54,11 +59,14 @@ final class HomeViewController: UIViewController {
     private func setupViews() {
         title = "CheckBuddy"
         navigationItem.rightBarButtonItem = settingsButton
-        settingsButton.accessibilityLabel = "Settings"
+        settingsButton.accessibilityLabel = L10n.Settings.title
         view.backgroundColor = .systemBackground
 
-        vinField.placeholder = "e.g. 1HGCM82633A004352"
         vinField.font = .monospacedSystemFont(ofSize: 20, weight: .medium)
+        vinField.attributedPlaceholder = NSAttributedString(
+            string: L10n.Home.vinPlaceholder,
+            attributes: [.font: UIFont.systemFont(ofSize: 20)]
+        )
         vinField.borderStyle = .roundedRect
         vinField.autocapitalizationType = .allCharacters
         vinField.autocorrectionType = .no
@@ -70,7 +78,7 @@ final class HomeViewController: UIViewController {
         counterLabel.textColor = .secondaryLabel
         counterLabel.textAlignment = .right
 
-        checkButton.configuration?.title = "Check VIN"
+        checkButton.configuration?.title = L10n.Home.checkVin
         checkButton.configuration?.cornerStyle = .capsule
         checkButton.configuration?.baseBackgroundColor = Theme.blue
     }
@@ -80,11 +88,11 @@ final class HomeViewController: UIViewController {
         imageView.contentMode = .scaleAspectFit
 
         let titleLabel = UILabel()
-        titleLabel.text = "Enter your VIN"
+        titleLabel.text = L10n.Home.enterVinTitle
         titleLabel.font = .systemFont(ofSize: 24, weight: .bold)
 
         let messageLabel = UILabel()
-        messageLabel.text = "17 characters, usually on the dashboard or the driver's door frame."
+        messageLabel.text = L10n.Home.enterVinMessage
         messageLabel.textColor = .secondaryLabel
         messageLabel.numberOfLines = 0
 

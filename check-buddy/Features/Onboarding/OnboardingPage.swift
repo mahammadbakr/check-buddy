@@ -8,24 +8,26 @@ struct OnboardingPage {
 }
 
 extension OnboardingPage {
-    static let all = [
-        OnboardingPage(
-            image: .onboardingWelcome,
-            title: "Meet CheckBuddy",
-            message: "Your friendly sidekick for knowing any car inside out — before you buy, sell, or drive.",
-            color: Theme.blue
-        ),
-        OnboardingPage(
-            image: .onboardingEnterVin,
-            title: "Enter the VIN",
-            message: "Type the 17-character VIN. You'll find it on the dashboard or the driver's door frame.",
-            color: Theme.amber
-        ),
-        OnboardingPage(
-            image: .onboardingReport,
-            title: "See every detail",
-            message: "Make, model, engine, specs and more — all in one clean, easy-to-read report.",
-            color: Theme.green
-        ),
-    ]
+    static var all: [OnboardingPage] {
+        [
+            OnboardingPage(
+                image: .onboardingWelcome,
+                title: L10n.Onboarding.welcomeTitle,
+                message: L10n.Onboarding.welcomeMessage,
+                color: Theme.blue
+            ),
+            OnboardingPage(
+                image: .onboardingEnterVin,
+                title: L10n.Onboarding.enterVinTitle,
+                message: L10n.Onboarding.enterVinMessage,
+                color: Theme.amber
+            ),
+            OnboardingPage(
+                image: .onboardingReport,
+                title: L10n.Onboarding.reportTitle,
+                message: L10n.Onboarding.reportMessage,
+                color: Theme.green
+            ),
+        ]
+    }
 }

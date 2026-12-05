@@ -1,0 +1,1202 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "common_ok": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OK"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "حسنًا"
+          }
+        },
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "باشە"
+          }
+        }
+      }
+    },
+    "common_try_again": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Try Again"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "حاول مرة أخرى"
+          }
+        },
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "دووبارە هەوڵ بدەرەوە"
+          }
+        }
+      }
+    },
+    "home_check_vin": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Check VIN"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "افحص رقم الشاصي"
+          }
+        },
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "پشکنینی ژمارەی شاسی"
+          }
+        }
+      }
+    },
+    "home_enter_vin_message": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "17 characters, usually on the dashboard or the driver's door frame."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "17 حرفًا، تجده عادةً على لوحة القيادة أو إطار باب السائق."
+          }
+        },
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "17 پیت، زۆربەی کات لەسەر داشبۆرد یان چوارچێوەی دەرگای شۆفێرە."
+          }
+        }
+      }
+    },
+    "home_enter_vin_title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enter your VIN"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أدخل رقم الشاصي"
+          }
+        },
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ژمارەی شاسی بنووسە"
+          }
+        }
+      }
+    },
+    "home_vin_placeholder": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "e.g. 1HGCM82633A004352"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مثال: 1HGCM82633A004352"
+          }
+        },
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "نموونە: 1HGCM82633A004352"
+          }
+        }
+      }
+    },
+    "onboarding_enter_vin_message": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Type the 17-character VIN. You'll find it on the dashboard or the driver's door frame."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اكتب رقم الشاصي المكوّن من 17 حرفًا. تجده على لوحة القيادة أو إطار باب السائق."
+          }
+        },
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ژمارەی شاسیی 17 پیتی بنووسە. لەسەر داشبۆرد یان چوارچێوەی دەرگای شۆفێر دەیدۆزیتەوە."
+          }
+        }
+      }
+    },
+    "onboarding_enter_vin_title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enter the VIN"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أدخل رقم الشاصي"
+          }
+        },
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ژمارەی شاسی بنووسە"
+          }
+        }
+      }
+    },
+    "onboarding_get_started": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Get Started"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ابدأ الآن"
+          }
+        },
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "دەست پێبکە"
+          }
+        }
+      }
+    },
+    "onboarding_next": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Next"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "التالي"
+          }
+        },
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "دواتر"
+          }
+        }
+      }
+    },
+    "onboarding_report_message": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Make, model, engine, specs and more — all in one clean, easy-to-read report."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الماركة والطراز والمحرك والمواصفات والمزيد — كلها في تقرير واضح وسهل القراءة."
+          }
+        },
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مارکە، مۆدێل، مەکینە، تایبەتمەندییەکان و زیاتر — هەمووی لە ڕاپۆرتێکی ڕوون و ئاسان."
+          }
+        }
+      }
+    },
+    "onboarding_report_title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "See every detail"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اطّلع على كل التفاصيل"
+          }
+        },
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "هەموو وردەکارییەکان ببینە"
+          }
+        }
+      }
+    },
+    "onboarding_skip": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skip"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تخطٍّ"
+          }
+        },
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تێپەڕاندن"
+          }
+        }
+      }
+    },
+    "onboarding_welcome_message": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your friendly sidekick for knowing any car inside out — before you buy, sell, or drive."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "رفيقك الودود لمعرفة كل شيء عن أي سيارة — قبل أن تشتري أو تبيع أو تقود."
+          }
+        },
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "هاوڕێ دۆستانەکەت بۆ ناسینی هەموو شتێکی هەر ئۆتۆمبێلێک — پێش کڕین، فرۆشتن یان لێخوڕین."
+          }
+        }
+      }
+    },
+    "onboarding_welcome_title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meet CheckBuddy"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تعرّف على CheckBuddy"
+          }
+        },
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ئاشنابە بە CheckBuddy"
+          }
+        }
+      }
+    },
+    "reports_autocheck": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AutoCheck Report"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تقرير AutoCheck"
+          }
+        },
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ڕاپۆرتی AutoCheck"
+          }
+        }
+      }
+    },
+    "reports_carfax": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Carfax Report"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تقرير Carfax"
+          }
+        },
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ڕاپۆرتی Carfax"
+          }
+        }
+      }
+    },
+    "reports_copart": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Search on Copart"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ابحث في Copart"
+          }
+        },
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "گەڕان لە Copart"
+          }
+        }
+      }
+    },
+    "reports_iaai": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Search on IAAI"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ابحث في IAAI"
+          }
+        },
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "گەڕان لە IAAI"
+          }
+        }
+      }
+    },
+    "reports_nicb": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "NICB VINCheck (Free)"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "NICB VINCheck (مجاني)"
+          }
+        },
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "NICB VINCheck (بەخۆڕایی)"
+          }
+        }
+      }
+    },
+    "reports_nmvtis": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "NMVTIS Report Providers"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مزوّدو تقارير NMVTIS"
+          }
+        },
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "دابینکەرانی ڕاپۆرتی NMVTIS"
+          }
+        }
+      }
+    },
+    "reports_title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Full History Reports"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تقارير السجل الكامل"
+          }
+        },
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ڕاپۆرتی تەواوی مێژوو"
+          }
+        }
+      }
+    },
+    "settings_about": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "About"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "حول التطبيق"
+          }
+        },
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "دەربارە"
+          }
+        }
+      }
+    },
+    "settings_appearance": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Appearance"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "المظهر"
+          }
+        },
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ڕووکار"
+          }
+        }
+      }
+    },
+    "settings_appearance_dark": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dark"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "داكن"
+          }
+        },
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تاریک"
+          }
+        }
+      }
+    },
+    "settings_appearance_light": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Light"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "فاتح"
+          }
+        },
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ڕووناک"
+          }
+        }
+      }
+    },
+    "settings_appearance_system": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "System"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "حسب النظام"
+          }
+        },
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "وەک سیستەم"
+          }
+        }
+      }
+    },
+    "settings_copy_email": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy Email"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "نسخ البريد الإلكتروني"
+          }
+        },
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "کۆپیکردنی ئیمەیڵ"
+          }
+        }
+      }
+    },
+    "settings_language": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Language"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اللغة"
+          }
+        },
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "زمان"
+          }
+        }
+      }
+    },
+    "settings_support": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Support"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الدعم"
+          }
+        },
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "پشتگیری"
+          }
+        }
+      }
+    },
+    "settings_support_alert_message": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Email us at %@"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "راسلنا على %@"
+          }
+        },
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ئیمەیڵمان بۆ بنێرە: %@"
+          }
+        }
+      }
+    },
+    "settings_support_alert_title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Contact Support"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تواصل مع الدعم"
+          }
+        },
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "پەیوەندی بە پشتگیری"
+          }
+        }
+      }
+    },
+    "settings_terms": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Terms and Conditions"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الشروط والأحكام"
+          }
+        },
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مەرج و ڕێساکان"
+          }
+        }
+      }
+    },
+    "settings_terms_body": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Last updated: December 2026\n\n1. About CheckBuddy\nCheckBuddy lets you look up basic vehicle information from a VIN. The data comes from the U.S. National Highway Traffic Safety Administration (NHTSA) vPIC database.\n\n2. Information only\nResults are provided \"as is\" for general information. We don't guarantee they are complete, accurate, or up to date, and they are not a vehicle history report. Always confirm important details with a qualified professional before buying or selling a vehicle.\n\n3. Your data\nThe VIN you enter is sent to NHTSA to decode it. CheckBuddy does not create accounts or store your searches on a server.\n\n4. Acceptable use\nDon't use CheckBuddy for anything unlawful, or try to disrupt the app or the services it relies on.\n\n5. Changes\nWe may update these terms from time to time. Continuing to use the app means you accept the latest version.\n\n6. Contact\nQuestions? Reach us from Settings → Support."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "آخر تحديث: ديسمبر 2026\n\n1. حول CheckBuddy\nيتيح لك CheckBuddy الاطلاع على معلومات أساسية عن السيارة من رقم الشاصي (VIN). تأتي البيانات من قاعدة بيانات vPIC التابعة للإدارة الوطنية الأمريكية لسلامة المرور على الطرق السريعة (NHTSA).\n\n2. للمعلومات فقط\nتُقدَّم النتائج \"كما هي\" لأغراض المعلومات العامة. لا نضمن أنها كاملة أو دقيقة أو محدّثة، وهي ليست تقريرًا عن سجل السيارة. تأكّد دائمًا من التفاصيل المهمة مع مختص مؤهل قبل شراء أي سيارة أو بيعها.\n\n3. بياناتك\nيُرسَل رقم الشاصي الذي تُدخله إلى NHTSA لفك ترميزه. لا يُنشئ CheckBuddy حسابات ولا يحفظ عمليات بحثك على أي خادم.\n\n4. الاستخدام المقبول\nلا تستخدم CheckBuddy لأي غرض غير قانوني، ولا تحاول تعطيل التطبيق أو الخدمات التي يعتمد عليها.\n\n5. التغييرات\nقد نحدّث هذه الشروط من وقت لآخر. استمرارك في استخدام التطبيق يعني موافقتك على أحدث نسخة.\n\n6. التواصل\nلديك أسئلة؟ تواصل معنا من الإعدادات ← الدعم."
+          }
+        },
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "دوایین نوێکردنەوە: دیسەمبەری 2026\n\n1. دەربارەی CheckBuddy\nCheckBuddy ڕێگەت پێدەدات زانیاریی سەرەتایی دەربارەی ئۆتۆمبێل لە ڕێگەی ژمارەی شاسی (VIN) ببینیت. داتاکان لە بنکەدراوەی vPIC ـی ئیدارەی نیشتمانیی سەلامەتیی هاتوچۆی ڕێگاکانی ئەمریکا (NHTSA) وەردەگیرێن.\n\n2. تەنها بۆ زانیاری\nئەنجامەکان \"وەک خۆیان\" بۆ زانیاریی گشتی پێشکەش دەکرێن. گەرەنتی ناکەین کە تەواو، ورد یان نوێ بن، و ڕاپۆرتی مێژووی ئۆتۆمبێل نین. هەمیشە پێش کڕین یان فرۆشتنی ئۆتۆمبێل، وردەکارییە گرنگەکان لەگەڵ کەسێکی شارەزا پشتڕاست بکەرەوە.\n\n3. داتاکانت\nئەو ژمارەی شاسییەی دەینووسیت بۆ NHTSA دەنێردرێت بۆ ئەوەی شی بکرێتەوە. CheckBuddy هەژمار دروست ناکات و گەڕانەکانت لەسەر هیچ سێرڤەرێک هەڵناگرێت.\n\n4. بەکارهێنانی ڕێگەپێدراو\nCheckBuddy بۆ هیچ کارێکی نایاسایی بەکارمەهێنە، و هەوڵ مەدە ئەپەکە یان ئەو خزمەتگوزارییانەی پشتیان پێدەبەستێت تێک بدەیت.\n\n5. گۆڕانکارییەکان\nلەوانەیە جار جار ئەم مەرجانە نوێ بکەینەوە. بەردەوامبوونت لە بەکارهێنانی ئەپەکە واتە ڕازیبوونت بە دوایین وەشان.\n\n6. پەیوەندی\nپرسیارت هەیە؟ لە ڕێکخستنەکان ← پشتگیری پەیوەندیمان پێوە بکە."
+          }
+        }
+      }
+    },
+    "settings_title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Settings"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الإعدادات"
+          }
+        },
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ڕێکخستنەکان"
+          }
+        }
+      }
+    },
+    "settings_version": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Version %@ (%@)"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الإصدار %@ (%@)"
+          }
+        },
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "وەشانی %@ (%@)"
+          }
+        }
+      }
+    },
+    "vehicle_body": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Body"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الهيكل"
+          }
+        },
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "شێوەی لاشە"
+          }
+        }
+      }
+    },
+    "vehicle_built_in": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Built in"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بلد الصنع"
+          }
+        },
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "وڵاتی دروستکردن"
+          }
+        }
+      }
+    },
+    "vehicle_cylinders": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cylinders"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الأسطوانات"
+          }
+        },
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "سیلەندەر"
+          }
+        }
+      }
+    },
+    "vehicle_doors": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Doors"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الأبواب"
+          }
+        },
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "دەرگاکان"
+          }
+        }
+      }
+    },
+    "vehicle_drive": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Drive"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "نظام الدفع"
+          }
+        },
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "سیستەمی ڕاکێشان"
+          }
+        }
+      }
+    },
+    "vehicle_engine": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Engine"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "المحرك"
+          }
+        },
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مەکینە"
+          }
+        }
+      }
+    },
+    "vehicle_error_network": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Something went wrong. Check your connection and try again."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "حدث خطأ ما. تحقّق من اتصالك وحاول مرة أخرى."
+          }
+        },
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "هەڵەیەک ڕوویدا. هێڵی ئینتەرنێتەکەت بپشکنە و دووبارە هەوڵ بدەرەوە."
+          }
+        }
+      }
+    },
+    "vehicle_error_not_found": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "We couldn't find a car for this VIN. Please double-check it."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لم نعثر على سيارة بهذا الرقم. يرجى التحقق منه."
+          }
+        },
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "هیچ ئۆتۆمبێلێک بۆ ئەم ژمارەیە نەدۆزرایەوە. تکایە دووبارە بیپشکنەوە."
+          }
+        }
+      }
+    },
+    "vehicle_fuel": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fuel"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الوقود"
+          }
+        },
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "سووتەمەنی"
+          }
+        }
+      }
+    },
+    "vehicle_make": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Make"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الماركة"
+          }
+        },
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مارکە"
+          }
+        }
+      }
+    },
+    "vehicle_manufacturer": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Manufacturer"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الشركة المصنّعة"
+          }
+        },
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "کۆمپانیای دروستکەر"
+          }
+        }
+      }
+    },
+    "vehicle_model": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Model"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الطراز"
+          }
+        },
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مۆدێل"
+          }
+        }
+      }
+    },
+    "vehicle_transmission": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Transmission"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ناقل الحركة"
+          }
+        },
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "گێڕبۆکس"
+          }
+        }
+      }
+    },
+    "vehicle_trim": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trim"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الفئة"
+          }
+        },
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ئاست"
+          }
+        }
+      }
+    },
+    "vehicle_type": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Type"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "النوع"
+          }
+        },
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "جۆر"
+          }
+        }
+      }
+    },
+    "vehicle_year": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Year"
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "السنة"
+          }
+        },
+        "ckb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ساڵ"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

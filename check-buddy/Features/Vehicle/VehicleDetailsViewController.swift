@@ -92,7 +92,7 @@ final class VehicleDetailsViewController: UIViewController {
         errorLabel.textAlignment = .center
         errorLabel.numberOfLines = 0
 
-        retryButton.configuration?.title = "Try Again"
+        retryButton.configuration?.title = L10n.Common.tryAgain
         retryButton.configuration?.cornerStyle = .capsule
 
         errorStack.axis = .vertical
@@ -106,13 +106,13 @@ final class VehicleDetailsViewController: UIViewController {
 
     private func setupReports() {
         let titleLabel = UILabel()
-        titleLabel.text = "Full History Reports"
+        titleLabel.text = L10n.Reports.title
         titleLabel.font = .preferredFont(forTextStyle: .headline)
 
         reportButtons = viewModel.reportLinks.map { link in
             var configuration = UIButton.Configuration.gray()
             configuration.title = link.title
-            configuration.image = UIImage(systemName: "arrow.up.right.square")
+            configuration.image = Icon.externalLink.image
             configuration.imagePlacement = .trailing
             configuration.imagePadding = 8
             configuration.cornerStyle = .large

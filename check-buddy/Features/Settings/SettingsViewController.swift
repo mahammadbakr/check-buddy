@@ -23,7 +23,7 @@ final class SettingsViewController: UIViewController {
 
     override func viewDidLoad() {
         super.viewDidLoad()
-        title = "Settings"
+        title = L10n.Settings.title
         tableView.register(UITableViewCell.self, forCellReuseIdentifier: "cell")
         tableView.dataSource = self
         bind()
@@ -68,13 +68,13 @@ extension SettingsViewController: UITableViewDataSource {
 
         var content = cell.defaultContentConfiguration()
         content.text = row.title
-        content.image = UIImage(systemName: row.iconName)
+        content.image = row.icon.image
         cell.contentConfiguration = content
 
         switch row {
         case .appearance(let appearance):
             cell.accessoryType = appearance == selectedAppearance ? .checkmark : .none
-        case .terms, .support:
+        case .language, .terms, .support:
             cell.accessoryType = .disclosureIndicator
         }
         return cell

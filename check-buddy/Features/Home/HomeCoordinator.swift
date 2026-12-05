@@ -5,14 +5,21 @@ final class HomeCoordinator: Coordinator {
     private let window: UIWindow
     private let vehicleService: VehicleServicing
     private let appearanceService: AppearanceServicing
+    private let languageService: LanguageServicing
     private var settingsCoordinator: Coordinator?
     private let navigationController = UINavigationController()
     private let disposeBag = DisposeBag()
 
-    init(window: UIWindow, vehicleService: VehicleServicing, appearanceService: AppearanceServicing) {
+    init(
+        window: UIWindow,
+        vehicleService: VehicleServicing,
+        appearanceService: AppearanceServicing,
+        languageService: LanguageServicing
+    ) {
         self.window = window
         self.vehicleService = vehicleService
         self.appearanceService = appearanceService
+        self.languageService = languageService
     }
 
     func start() {
@@ -42,7 +49,11 @@ final class HomeCoordinator: Coordinator {
     }
 
     private func showSettings() {
-        let coordinator = SettingsCoordinator(navigationController: navigationController, appearanceService: appearanceService)
+        let coordinator = SettingsCoordinator(
+            navigationController: navigationController,
+            appearanceService: appearanceService,
+            languageService: languageService
+        )
         settingsCoordinator = coordinator
         coordinator.start()
     }

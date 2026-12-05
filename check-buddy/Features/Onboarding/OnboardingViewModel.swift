@@ -1,3 +1,4 @@
+import Foundation
 import RxCocoa
 import RxSwift
 
@@ -55,7 +56,7 @@ final class OnboardingViewModel: ViewModelType {
 
         return Output(
             currentPage: currentPage.asDriver(),
-            buttonTitle: isLastPage.map { $0 ? "Get Started" : "Next" },
+            buttonTitle: isLastPage.map { $0 ? L10n.Onboarding.getStarted : L10n.Onboarding.next },
             isSkipHidden: isLastPage
         )
     }

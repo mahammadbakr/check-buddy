@@ -4,22 +4,25 @@ import RxSwift
 
 enum SettingsRow: Equatable {
     case appearance(Appearance)
+    case language
     case terms
     case support
 
     var title: String {
         switch self {
         case .appearance(let appearance): appearance.title
-        case .terms: "Terms and Conditions"
-        case .support: "Support"
+        case .language: L10n.Settings.language
+        case .terms: L10n.Settings.terms
+        case .support: L10n.Settings.support
         }
     }
 
-    var iconName: String {
+    var icon: Icon {
         switch self {
-        case .appearance(let appearance): appearance.iconName
-        case .terms: "doc.text"
-        case .support: "envelope"
+        case .appearance(let appearance): appearance.icon
+        case .language: .language
+        case .terms: .terms
+        case .support: .support
         }
     }
 }
@@ -30,6 +33,7 @@ struct SettingsSection {
 }
 
 enum SettingsRoute {
+    case language
     case terms
     case support
 }
@@ -44,8 +48,9 @@ final class SettingsViewModel: ViewModelType {
     }
 
     let sections = [
-        SettingsSection(title: "Appearance", rows: Appearance.allCases.map { .appearance($0) }),
-        SettingsSection(title: "About", rows: [.terms, .support]),
+        SettingsSection(title: L10n.Settings.appearance, rows: Appearance.allCases.map { .appearance($0) }),
+        SettingsSection(title: L10n.Settings.language, rows: [.language]),
+        SettingsSection(title: L10n.Settings.about, rows: [.terms, .support]),
     ]
 
     let version: String
@@ -59,7 +64,7 @@ final class SettingsViewModel: ViewModelType {
         self.appearanceService = appearanceService
         let shortVersion = bundle.infoDictionary?["CFBundleShortVersionString"] as? String ?? "-"
         let build = bundle.infoDictionary?["CFBundleVersion"] as? String ?? "-"
-        version = "Version \(shortVersion) (\(build))"
+        version = L10n.Settings.version(shortVersion, build: build)
     }
 
     func transform(_ input: Input) -> Output {
@@ -67,6 +72,7 @@ final class SettingsViewModel: ViewModelType {
             .subscribe(onNext: { [appearanceService, routeRelay] row in
                 switch row {
                 case .appearance(let appearance): appearanceService.set(appearance)
+                case .language: routeRelay.accept(.language)
                 case .terms: routeRelay.accept(.terms)
                 case .support: routeRelay.accept(.support)
                 }

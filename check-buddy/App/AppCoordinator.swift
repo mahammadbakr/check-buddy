@@ -7,6 +7,7 @@ final class AppCoordinator: Coordinator {
     private let onboardingService: OnboardingServicing
     private let vehicleService: VehicleServicing
     private let appearanceService: AppearanceServicing
+    private let languageService: LanguageServicing
     private let disposeBag = DisposeBag()
     private(set) var child: Coordinator?
 
@@ -15,17 +16,20 @@ final class AppCoordinator: Coordinator {
         launchStrategy: LaunchStrategy,
         onboardingService: OnboardingServicing,
         vehicleService: VehicleServicing,
-        appearanceService: AppearanceServicing
+        appearanceService: AppearanceServicing,
+        languageService: LanguageServicing
     ) {
         self.window = window
         self.launchStrategy = launchStrategy
         self.onboardingService = onboardingService
         self.vehicleService = vehicleService
         self.appearanceService = appearanceService
+        self.languageService = languageService
     }
 
     func start() {
         bindAppearance()
+        bindLanguage()
 
         switch launchStrategy.initialRoute() {
         case .onboarding:
@@ -47,8 +51,26 @@ final class AppCoordinator: Coordinator {
             .disposed(by: disposeBag)
     }
 
+    private func bindLanguage() {
+        languageService.language
+            .distinctUntilChanged()
+            .do(onNext: { [window] language in
+                L10n.bundle = language.bundle
+                UIView.appearance().semanticContentAttribute = language.direction
+                window.traitOverrides.layoutDirection = language == .english ? .leftToRight : .rightToLeft
+            })
+            .skip(1)
+            .subscribe(onNext: { [weak self] _ in self?.showHome() })
+            .disposed(by: disposeBag)
+    }
+
     private func showHome() {
-        show(HomeCoordinator(window: window, vehicleService: vehicleService, appearanceService: appearanceService))
+        show(HomeCoordinator(
+            window: window,
+            vehicleService: vehicleService,
+            appearanceService: appearanceService,
+            languageService: languageService
+        ))
     }
 
     private func show(_ coordinator: Coordinator) {

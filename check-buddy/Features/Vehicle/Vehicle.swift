@@ -20,20 +20,20 @@ struct Vehicle: Equatable {
         let engineSize = fields["DisplacementL"].flatMap(Double.init).map { String(format: "%.1f L", $0) }
 
         let rows: [(String, String?)] = [
-            ("Year", fields["ModelYear"]),
-            ("Make", make.capitalized),
-            ("Model", fields["Model"]),
-            ("Trim", fields["Trim"]),
-            ("Body", fields["BodyClass"]),
-            ("Type", fields["VehicleType"]?.capitalized),
-            ("Engine", engineSize),
-            ("Cylinders", fields["EngineCylinders"]),
-            ("Fuel", fields["FuelTypePrimary"]),
-            ("Drive", fields["DriveType"]),
-            ("Transmission", fields["TransmissionStyle"]),
-            ("Doors", fields["Doors"]),
-            ("Manufacturer", fields["Manufacturer"]?.capitalized),
-            ("Built in", fields["PlantCountry"]?.capitalized),
+            (L10n.Vehicle.year, fields["ModelYear"]),
+            (L10n.Vehicle.make, make.capitalized),
+            (L10n.Vehicle.model, fields["Model"]),
+            (L10n.Vehicle.trim, fields["Trim"]),
+            (L10n.Vehicle.body, fields["BodyClass"]),
+            (L10n.Vehicle.type, fields["VehicleType"]?.capitalized),
+            (L10n.Vehicle.engine, engineSize),
+            (L10n.Vehicle.cylinders, fields["EngineCylinders"]),
+            (L10n.Vehicle.fuel, fields["FuelTypePrimary"]),
+            (L10n.Vehicle.drive, fields["DriveType"]),
+            (L10n.Vehicle.transmission, fields["TransmissionStyle"]),
+            (L10n.Vehicle.doors, fields["Doors"]),
+            (L10n.Vehicle.manufacturer, fields["Manufacturer"]?.capitalized),
+            (L10n.Vehicle.builtIn, fields["PlantCountry"]?.capitalized),
         ]
 
         details = rows.compactMap { title, value in
